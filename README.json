@@ -21,7 +21,7 @@
                 "open_issues": 24,
                 "owner": "webdriverio",
                 "repo": "visual-testing",
-                "stars": 167,
+                "stars": 166,
                 "topics": [
                   "testing",
                   "visual",
@@ -322,7 +322,7 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-07-10T16:00:26Z",
-                "open_issues": 4,
+                "open_issues": 5,
                 "owner": "Cubenest",
                 "repo": "rrweb-stack",
                 "stars": 9,
@@ -1002,7 +1002,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:01:36.876Z",
+    "last_updated": "2026-11-28T17:36:36.457Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome WebdriverIO resources, libraries and tools",
